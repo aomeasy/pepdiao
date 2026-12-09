@@ -3,24 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>คู่มือการใช้งาน · แป๊บเดียว</title>
-<meta name="description" content="วิธีติดตั้ง เชื่อมต่อ Google Sheet ตั้งค่า และวนรันคิวของ Clip Poster Helper">
+<title>คู่มือติดตั้งและใช้งาน · แป๊บเดียว</title>
+<meta name="description" content="วิธีติดตั้งส่วนขยาย Chrome ของแป๊บเดียวด้วยตัวเอง (Load unpacked) การปักหมุด การอัปเดต แก้ปัญหา และคู่มือใช้งาน Clip Poster Helper">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://pepdiao.com/guide/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="แป๊บเดียว">
-<meta property="og:title" content="คู่มือการใช้งาน · แป๊บเดียว"><meta property="og:description" content="วิธีติดตั้ง เชื่อมต่อ Google Sheet ตั้งค่า และวนรันคิวของ Clip Poster Helper">
+<meta property="og:title" content="คู่มือติดตั้งและใช้งาน · แป๊บเดียว"><meta property="og:description" content="วิธีติดตั้งส่วนขยาย Chrome ของแป๊บเดียวด้วยตัวเอง (Load unpacked) การปักหมุด การอัปเดต แก้ปัญหา และคู่มือใช้งาน Clip Poster Helper">
 <meta property="og:url" content="https://pepdiao.com/guide/"><meta property="og:image" content="https://pepdiao.com/images/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="th_TH"><meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="คู่มือการใช้งาน · แป๊บเดียว">
-<meta name="twitter:description" content="วิธีติดตั้ง เชื่อมต่อ Google Sheet ตั้งค่า และวนรันคิวของ Clip Poster Helper"><meta name="twitter:image" content="https://pepdiao.com/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="คู่มือติดตั้งและใช้งาน · แป๊บเดียว">
+<meta name="twitter:description" content="วิธีติดตั้งส่วนขยาย Chrome ของแป๊บเดียวด้วยตัวเอง (Load unpacked) การปักหมุด การอัปเดต แก้ปัญหา และคู่มือใช้งาน Clip Poster Helper"><meta name="twitter:image" content="https://pepdiao.com/images/og-image.png">
 <meta name="theme-color" content="#0e1526">
 <link rel="icon" type="image/png" href="../images/favicon.png"><link rel="apple-touch-icon" href="../images/favicon.png">
 <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
-
+<style>
+.toc{margin:0 0 8px}.toc .cta{height:40px;font-size:16px;padding:0 16px}
+.prose h2[id],.prose h3[id]{scroll-margin-top:110px}
+.prose h3{font-size:22px;margin:28px 0 8px}
+.prose .part{font-size:clamp(28px,3.8vw,36px);margin:64px 0 6px;padding-top:28px;border-top:1px solid var(--line)}
+</style>
 </head><body>
 <a class="skip" href="#main"><span data-en="Skip to content">ข้ามไปเนื้อหา</span></a>
 <header class="bar"><div class="in">
@@ -33,25 +38,90 @@
 <a class="cta nav" href="../contact/index.html"><span data-en="Contact us">ติดต่อเรา</span></a>
 <button class="sq burger" id="burger" aria-label="เมนู" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></div></header>
-<main id="main"><div class="in ph"><h1><span data-en="Guide">คู่มือการใช้งาน</span></h1><p class="sub"><span data-en="From install to your first queue run">จากติดตั้งจนวนรันคิวครั้งแรก</span></p></div>
+<main id="main"><div class="in ph"><h1><span data-en="Guide">คู่มือการใช้งาน</span></h1><p class="sub"><span data-en="Install our Chrome extensions, then learn each tool step by step">ติดตั้งส่วนขยาย Chrome ของเรา แล้วเรียนรู้การใช้งานแต่ละตัวทีละขั้น</span></p>
+<div class="acts toc"><a class="cta ghost" href="#before"><span data-en="Before you start">ก่อนเริ่ม</span></a><a class="cta ghost" href="#install"><span data-en="Install">ติดตั้ง</span></a><a class="cta ghost" href="#pin"><span data-en="Pin &amp; open">ปักหมุดและเปิดใช้</span></a><a class="cta ghost" href="#update"><span data-en="Update &amp; remove">อัปเดตและถอน</span></a><a class="cta ghost" href="#trouble"><span data-en="Troubleshooting">แก้ปัญหา</span></a><a class="cta ghost" href="#clip-poster-helper">Clip Poster Helper</a></div></div>
 <section class="in prose">
-<h2 id="install">1. ติดตั้งส่วนขยาย</h2>
-<ol><li>เปิดหน้าสินค้า Clip Poster Helper แล้วกดปุ่มติดตั้งจาก Chrome Web Store</li><li>กดไอคอนจิ๊กซอว์ที่แถบเครื่องมือของ Chrome แล้วกดปักหมุดส่วนขยายไว้</li><li>คลิกไอคอนส่วนขยายเพื่อเปิดแผงข้าง (Side Panel)</li></ol>
-<h2 id="sheet">2. เตรียมและเชื่อมต่อ Google Sheet</h2>
-<ol><li>สร้างชีตที่ใส่ข้อมูลคลิปแถวละหนึ่งรายการ เช่น ชื่อไฟล์คลิป caption เวลาโพสต์ และแพลตฟอร์ม</li><li>เปิดหัวข้อ การเชื่อมต่อชีต ในแผงข้างของส่วนขยาย</li><li>ทำตามขั้นตอนบนหน้าจอเพื่อเชื่อมต่อชีตที่ต้องการ</li></ol>
-<h2 id="mode">3. ตั้งค่าโหมดการทำงาน</h2>
-<p>ในหัวข้อ การทำงาน มีสวิตช์สองตัว</p>
-<ul><li><b>ให้โปรแกรมกดยืนยันและตรวจผลอัตโนมัติ</b> ปิดไว้เป็นค่าเริ่มต้น ถ้าเปิด ระบบจะตรวจความพร้อมก่อนกด กดยืนยันให้ แล้วตรวจสัญญาณว่าโพสต์สำเร็จ</li>
-<li><b>ปิดแท็บให้เมื่อโพสต์สำเร็จ</b> ช่วยไม่ให้แท็บค้างเต็มหน้าจอ</li></ul>
-<p>ถ้ายังไม่มั่นใจ ให้ปิดโหมดอัตโนมัติไว้ก่อน แล้วตรวจและกดโพสต์เอง</p>
-<h2 id="run">4. วนรันคิว</h2>
-<ol><li>กดปุ่ม ตรวจสุขภาพระบบ (Health Check) เพื่อเช็กความพร้อมก่อนเริ่ม</li><li>กดปุ่ม วนรันคิวอัตโนมัติ ระบบจะทำทีละคลิป ทีละแพลตฟอร์ม และอัปเดตสถานะลงชีต</li><li>ดูสรุปด้านล่างว่า ทั้งหมด ลงแล้ว รอโพสต์ และต้องตรวจ อย่างละกี่รายการ</li></ol>
-<p>ถ้าระบบเจอข้อผิดพลาดหรือไม่แน่ใจ จะหยุดคิวทันที เพื่อไม่ให้โพสต์ผิดพลาดต่อเนื่อง</p>
-<h2 id="trouble">5. แก้ปัญหาเบื้องต้น</h2>
-<ul><li><b>คิวหยุดกลางทาง</b> เปิด Debug log ดูข้อความล่าสุด กดคัดลอก log แล้วส่งให้เราทางหน้าติดต่อเรา</li>
-<li><b>อยากเริ่มใหม่ทั้งหมด</b> กดปุ่ม รีเซ็ตคิวทั้งหมด / เริ่มต้นใหม่</li>
-<li><b>แพลตฟอร์มเปลี่ยนหน้าเว็บ</b> ตรวจหน้าประกาศอัปเดตว่ามีเวอร์ชันแก้หรือยัง</li></ul>
-<p class="note">ข้อควรรู้: คุณเป็นผู้รับผิดชอบการใช้งานบัญชีของคุณ ควรอ่านเงื่อนไขของแต่ละแพลตฟอร์มเรื่องเครื่องมืออัตโนมัติก่อนเปิดโหมดอัตโนมัติ</p>
+
+<h2 id="before"><span data-en="Before you start">ก่อนเริ่ม</span></h2>
+<ul>
+<li><b><span data-en="Browser:">เบราว์เซอร์:</span></b> <span data-en="Google Chrome on a computer (Windows, macOS or Linux). Keep Chrome up to date, because the side panel needs a recent version.">Google Chrome บนคอมพิวเตอร์ (Windows, macOS หรือ Linux) ควรอัปเดต Chrome เป็นเวอร์ชันล่าสุด เพราะแผงข้างต้องใช้ Chrome รุ่นใหม่</span></li>
+<li><b><span data-en="What you receive:">สิ่งที่คุณจะได้รับ:</span></b> <span data-en="We send the extension as a file (usually a .zip). It is not on the Chrome Web Store yet, so you install it yourself in a few steps below.">เราส่งส่วนขยายให้เป็นไฟล์ (โดยทั่วไปเป็น .zip) ตอนนี้ยังไม่อยู่บน Chrome Web Store จึงต้องติดตั้งเองตามขั้นตอนด้านล่าง</span></li>
+<li><b><span data-en="Work or school computer:">คอมพิวเตอร์ของที่ทำงานหรือโรงเรียน:</span></b> <span data-en="Some organizations block Developer mode. If you see the message that your browser is managed, see Troubleshooting.">บางองค์กรปิดโหมดนักพัฒนา ถ้า Chrome ขึ้นว่าเบราว์เซอร์ถูกจัดการโดยองค์กร ให้ดูหัวข้อแก้ปัญหา</span></li>
+</ul>
+
+<h2 id="install"><span data-en="Install the extension">ติดตั้งส่วนขยาย</span></h2>
+<ol>
+<li><b><span data-en="Unzip the file.">แตกไฟล์ .zip</span></b> <span data-en="Right-click the file and choose Extract all. Put the folder somewhere permanent, such as Documents. Do not install from inside the zip.">คลิกขวาที่ไฟล์แล้วเลือกแตกไฟล์ จากนั้นเก็บโฟลเดอร์ไว้ในที่ถาวร เช่น Documents ห้ามติดตั้งจากในไฟล์ zip โดยตรง</span></li>
+<li><b><span data-en="Open the extensions page.">เปิดหน้าส่วนขยายของ Chrome</span></b> <span data-en="Type chrome://extensions in the address bar and press Enter.">พิมพ์ chrome://extensions ในช่องที่อยู่แล้วกด Enter</span></li>
+<li><b><span data-en="Turn on Developer mode.">เปิด Developer mode</span></b> <span data-en="The switch is at the top right of the page.">สวิตช์อยู่มุมขวาบนของหน้า</span></li>
+<li><b><span data-en="Click Load unpacked.">กด Load unpacked</span></b> <span data-en="Choose the folder you unzipped, the one that contains the file manifest.json, then confirm.">เลือกโฟลเดอร์ที่แตกไฟล์ไว้ ซึ่งต้องเป็นโฟลเดอร์ที่มีไฟล์ manifest.json อยู่ข้างใน แล้วกดยืนยัน</span></li>
+<li><b><span data-en="Check the result.">ตรวจผล</span></b> <span data-en="The extension appears in the list with its switch turned on.">ส่วนขยายจะขึ้นในรายการ และสวิตช์ต้องเปิดอยู่</span></li>
+</ol>
+<p class="note"><span data-en="Do not move, rename or delete the extension folder after installing. Chrome reads the extension from that folder every time it starts.">อย่าย้าย เปลี่ยนชื่อ หรือลบโฟลเดอร์ส่วนขยายหลังติดตั้ง เพราะ Chrome อ่านส่วนขยายจากโฟลเดอร์นี้ทุกครั้งที่เปิดโปรแกรม</span></p>
+
+<h2 id="pin"><span data-en="Pin and open the extension">ปักหมุดและเปิดใช้งาน</span></h2>
+<ol>
+<li><span data-en="Click the puzzle icon in the Chrome toolbar.">คลิกไอคอนจิ๊กซอว์ที่แถบเครื่องมือของ Chrome</span></li>
+<li><span data-en="Click the pin next to the extension so its icon stays on the toolbar.">กดรูปหมุดข้างชื่อส่วนขยาย เพื่อให้ไอคอนอยู่บนแถบเครื่องมือตลอด</span></li>
+<li><span data-en="Click the icon to open the side panel, where you work with the extension.">คลิกไอคอนเพื่อเปิดแผงข้าง (Side Panel) ซึ่งเป็นที่ใช้งานส่วนขยาย</span></li>
+</ol>
+
+<h2 id="update"><span data-en="Update, turn off and remove">อัปเดต ปิดชั่วคราว และถอนการติดตั้ง</span></h2>
+<ul>
+<li><b><span data-en="Update:">อัปเดต:</span></b> <span data-en="When we send a new version, unzip it over the old folder (replace the files), then open chrome://extensions and click the reload icon on the extension card. Your settings are kept in most cases.">เมื่อเราส่งเวอร์ชันใหม่ ให้แตกไฟล์ทับโฟลเดอร์เดิม (แทนที่ไฟล์) แล้วเปิด chrome://extensions กดไอคอนรีโหลดที่การ์ดส่วนขยาย โดยทั่วไปการตั้งค่าเดิมจะยังอยู่</span></li>
+<li><b><span data-en="Turn off for a while:">ปิดชั่วคราว:</span></b> <span data-en="Use the switch on the extension card.">ใช้สวิตช์ที่การ์ดส่วนขยาย</span></li>
+<li><b><span data-en="Remove:">ถอนการติดตั้ง:</span></b> <span data-en="Click Remove on the card. You can then delete the folder.">กด Remove ที่การ์ดส่วนขยาย แล้วจึงลบโฟลเดอร์ได้</span></li>
+</ul>
+<p><span data-en="See what each release changed in the">ดูว่าแต่ละเวอร์ชันแก้อะไรบ้างได้ที่</span> <a href="../changelog/index.html"><span data-en="changelog">ประกาศอัปเดต</span></a></p>
+
+<h2 id="trouble"><span data-en="Troubleshooting installation">แก้ปัญหาการติดตั้ง</span></h2>
+<ul>
+<li><b><span data-en="No Load unpacked button:">ไม่เห็นปุ่ม Load unpacked</span></b> <span data-en="Developer mode is off. Turn it on at the top right.">แปลว่า Developer mode ยังปิดอยู่ ให้เปิดที่มุมขวาบน</span></li>
+<li><b><span data-en="Your browser is managed by your organization:">ขึ้นว่าเบราว์เซอร์ถูกจัดการโดยองค์กร:</span></b> <span data-en="Your administrator may block Developer mode or manual installs. Ask your IT team, or use a personal Chrome profile on a computer you manage.">ผู้ดูแลระบบอาจปิดโหมดนักพัฒนาหรือการติดตั้งเอง ให้แจ้งฝ่าย IT หรือใช้โปรไฟล์ Chrome ส่วนตัวบนเครื่องที่คุณดูแลเอง</span></li>
+<li><b><span data-en="Manifest file is missing or unreadable:">ขึ้นว่า Manifest file is missing or unreadable</span></b> <span data-en="You picked the wrong folder. Choose the folder that directly contains manifest.json, not the zip or an outer folder.">แปลว่าเลือกโฟลเดอร์ผิด ให้เลือกโฟลเดอร์ที่มี manifest.json อยู่ข้างในโดยตรง ไม่ใช่ไฟล์ zip หรือโฟลเดอร์ชั้นนอก</span></li>
+<li><b><span data-en="Extension disappeared or shows an error after a restart:">ส่วนขยายหายหรือขึ้น Error หลังเปิด Chrome ใหม่:</span></b> <span data-en="The folder was probably moved or deleted. Put it back, or load it again with Load unpacked.">มักเกิดจากโฟลเดอร์ถูกย้ายหรือลบ ให้นำกลับมาไว้ที่เดิม หรือกด Load unpacked เลือกใหม่</span></li>
+<li><b><span data-en="Chrome warns about developer mode extensions on startup:">Chrome เตือนเรื่องส่วนขยายโหมดนักพัฒนาตอนเปิดโปรแกรม:</span></b> <span data-en="This is normal for manual installs. Close the notice and keep the extension turned on.">เป็นเรื่องปกติของการติดตั้งเอง ให้ปิดข้อความเตือนและเก็บส่วนขยายไว้ในสถานะเปิด</span></li>
+<li><b><span data-en="Clicking the icon does nothing:">คลิกไอคอนแล้วไม่มีอะไรเกิดขึ้น:</span></b> <span data-en="Update Chrome, then click the reload icon on the extension card.">อัปเดต Chrome แล้วกดไอคอนรีโหลดที่การ์ดส่วนขยาย</span></li>
+</ul>
+<p><span data-en="Still stuck? Copy any error text and send it to us on the">ยังแก้ไม่ได้? คัดลอกข้อความ Error แล้วส่งให้เราที่หน้า</span> <a href="../contact/index.html"><span data-en="contact page">ติดต่อเรา</span></a></p>
+
+<h2 class="part" id="clip-poster-helper">Clip Poster Helper</h2>
+<p><span data-en="Pick rows from Google Sheets and the extension opens each upload page, fills the caption and sets the schedule.">เลือกแถวจาก Google Sheet แล้วส่วนขยายจะเปิดหน้าอัปโหลด ใส่ caption และตั้งเวลาให้ทีละรายการ</span> <a href="../products/clip-poster-helper/index.html"><span data-en="Product page">ดูหน้าสินค้า</span></a></p>
+
+<h3 id="cph-sheet"><span data-en="1. Connect your sheet">1. เชื่อมต่อ Google Sheet</span></h3>
+<ol>
+<li><span data-en="Prepare a sheet with one clip per row, for example file name, caption, post time and platform.">เตรียมชีตที่ใส่ข้อมูลคลิปแถวละหนึ่งรายการ เช่น ชื่อไฟล์คลิป caption เวลาโพสต์ และแพลตฟอร์ม</span></li>
+<li><span data-en="Open the side panel and click the gear icon to open Settings.">เปิดแผงข้างแล้วกดไอคอนฟันเฟืองเพื่อเข้าหน้าตั้งค่า</span></li>
+<li><span data-en="In Sheet connection, paste the Web App link of your sheet and enter the secret code.">ในหัวข้อ การเชื่อมต่อชีต วางลิงก์ Web App ของชีต และกรอกรหัสลับ</span></li>
+<li><span data-en="Click Connect and load sheet. The panel shows the sheet name, the number of rows and the last sync time.">กดปุ่ม เชื่อมต่อและโหลดชีต แผงจะแสดงชื่อชีต จำนวนแถว และเวลาที่ซิงก์ล่าสุด</span></li>
+</ol>
+<p class="note"><span data-en="Keep your Web App link and secret code private. Anyone with both can reach your sheet. Never post them in screenshots or chats.">เก็บลิงก์ Web App และรหัสลับเป็นความลับ ผู้ที่มีทั้งสองอย่างเข้าถึงชีตของคุณได้ อย่าแปะลงในภาพหน้าจอหรือแชต</span></p>
+<p><span data-en="If your sheet has no folder column, enter the clip folder path in the Clip folder field under Operation.">ถ้าชีตไม่มีคอลัมน์โฟลเดอร์ ให้กรอกพาธโฟลเดอร์คลิปในช่อง โฟลเดอร์คลิป ภายใต้หัวข้อ การทำงาน</span></p>
+
+<h3 id="cph-mode"><span data-en="2. Choose the posting mode">2. เลือกโหมดการโพสต์</span></h3>
+<p><span data-en="Under Operation there are two switches:">ในหัวข้อ การทำงาน มีสวิตช์สองตัว</span></p>
+<ul>
+<li><b><span data-en="Auto post:">โพสต์อัตโนมัติ:</span></b> <span data-en="Off by default. When off, the extension fills everything in and you check and press Post yourself. When on, it confirms and posts for real without asking again on each page.">ปิดไว้เป็นค่าเริ่มต้น เมื่อปิด ส่วนขยายจะกรอกข้อมูลให้ แล้วคุณตรวจและกดโพสต์เอง เมื่อเปิด ระบบจะกดยืนยันและโพสต์จริงทันทีโดยไม่ถามซ้ำในแต่ละหน้า</span></li>
+<li><b><span data-en="Close the tab after a successful post:">ปิดแท็บเมื่อโพสต์สำเร็จ:</span></b> <span data-en="Keeps your browser from filling up with tabs.">ช่วยไม่ให้แท็บค้างเต็มหน้าจอ</span></li>
+</ul>
+<p class="note"><span data-en="Not sure yet? Keep Auto post off and test with one clip first. You are responsible for your own accounts, so read each platform's rules on automation tools before turning it on.">ถ้ายังไม่มั่นใจ ให้ปิดโพสต์อัตโนมัติไว้และทดสอบกับคลิปเดียวก่อน คุณเป็นผู้รับผิดชอบบัญชีของคุณ ควรอ่านเงื่อนไขของแต่ละแพลตฟอร์มเรื่องเครื่องมืออัตโนมัติก่อนเปิดใช้</span></p>
+
+<h3 id="cph-run"><span data-en="3. Run the queue">3. รันคิว</span></h3>
+<ol>
+<li><span data-en="Under System check, click Health Check to confirm the extension and the posting page are ready.">ในหัวข้อ ตรวจระบบ กด ตรวจสุขภาพระบบ (Health Check) เพื่อเช็กว่าส่วนขยายและหน้าโพสต์พร้อมใช้งาน</span></li>
+<li><span data-en="Use the tabs at the top to filter: Pending, Needs review, Posted, All. You can search by file name or caption.">ใช้แท็บด้านบนกรองรายการ ได้แก่ รอโพสต์ ต้องตรวจ ลงแล้ว ทั้งหมด และค้นหาจากชื่อไฟล์หรือ caption ได้</span></li>
+<li><span data-en="Click Run queue at the bottom. The extension goes one clip and one platform at a time and writes the status back to your sheet.">กดปุ่ม รันคิว ที่ด้านล่าง ระบบจะทำทีละคลิป ทีละแพลตฟอร์ม และอัปเดตสถานะกลับลงชีต</span></li>
+<li><span data-en="To post a single row, click Open post page on that row instead.">ถ้าต้องการลงแค่รายการเดียว ให้กด เปิดหน้าโพสต์ ที่แถวนั้นแทน</span></li>
+</ol>
+<p><span data-en="If the extension hits an error or is unsure, it stops the queue immediately so mistakes do not repeat.">ถ้าระบบเจอข้อผิดพลาดหรือไม่แน่ใจ จะหยุดคิวทันที เพื่อไม่ให้ความผิดพลาดเกิดซ้ำต่อเนื่อง</span></p>
+
+<h3 id="cph-trouble"><span data-en="Troubleshooting Clip Poster Helper">แก้ปัญหา Clip Poster Helper</span></h3>
+<ul>
+<li><b><span data-en="Queue stopped midway:">คิวหยุดกลางทาง:</span></b> <span data-en="Open the Activity log in Settings, read the latest message, copy the log and send it to us on the contact page.">เปิด บันทึกการทำงาน ในหน้าตั้งค่า ดูข้อความล่าสุด กดคัดลอก log แล้วส่งให้เราที่หน้าติดต่อเรา</span></li>
+<li><b><span data-en="Sheet will not load:">โหลดชีตไม่ได้:</span></b> <span data-en="Check the Web App link and secret code, then click Connect and load sheet again.">ตรวจลิงก์ Web App และรหัสลับ แล้วกด เชื่อมต่อและโหลดชีต อีกครั้ง</span></li>
+<li><b><span data-en="A platform changed its page:">แพลตฟอร์มเปลี่ยนหน้าเว็บ:</span></b> <span data-en="Check the changelog for a fixed version.">ตรวจหน้าประกาศอัปเดตว่ามีเวอร์ชันแก้หรือยัง</span></li>
+</ul>
+
 </section><section class="in"><div class="ask"><div><h2><span data-en="Got an idea or need a tool we don&#x27;t have yet?">มีไอเดียหรืออยากได้เครื่องมือที่ยังไม่มี?</span></h2>
 <p><span data-en="Tell us about the repetitive task that eats your day. It might become our next extension.">เล่างานซ้ำๆ ที่คุณเสียเวลาทำทุกวัน เราอาจทำเป็นส่วนขยายตัวต่อไป</span></p></div>
 <a href="../contact/index.html"><span data-en="Send us your idea">ส่งไอเดียให้เรา</span></a></div></section></main>
