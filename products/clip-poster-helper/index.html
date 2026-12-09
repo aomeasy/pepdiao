@@ -21,6 +21,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Clip Poster Helper", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "inLanguage": "th"}</script>
+<style>
+.gal{position:relative}
+.gal-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gal-item{flex:0 0 min(300px,78%);scroll-snap-align:start;margin:0}
+.gal-item img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:22px;background:var(--surface)}
+.gal-item .micro{margin-top:10px;text-align:center}
+.gal-nav{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.gal-nav span{color:var(--muted);font-size:16px;flex:1}
+</style>
 </head><body>
 <a class="skip" href="#main"><span data-en="Skip to content">ข้ามไปเนื้อหา</span></a>
 <header class="bar"><div class="in">
@@ -53,14 +62,14 @@
 </div>
 
 <h2><span data-en="Screenshots">ภาพหน้าจอ</span></h2>
-<figure class="shot"><img src="../../images/cph-queue.png" alt="รายการคลิปรอโพสต์ แยกตามแพลตฟอร์มและเวลา" loading="lazy"></figure>
-<p class="micro"><span data-en="Clip queue by status, with time and platform">คิวคลิปแยกตามสถานะ พร้อมเวลาและแพลตฟอร์ม</span></p>
-<figure class="shot"><img src="../../images/cph-all.png" alt="รายการทั้งหมด แสดงสถานะลงแล้วของ Facebook, Instagram, TikTok" loading="lazy"></figure>
-<p class="micro"><span data-en="See every platform's status in one panel">ดูสถานะรายแพลตฟอร์มได้ในแผงเดียว</span></p>
-<figure class="shot"><img src="../../images/cph-settings.png" alt="หน้าตั้งค่า เชื่อมต่อชีต ธีม และสีเน้น" loading="lazy"></figure>
-<p class="micro"><span data-en="Sheet connection, theme and accent color settings">ตั้งค่าการเชื่อมต่อชีต ธีม และสีเน้น</span></p>
-<figure class="shot"><img src="../../images/cph-health.png" alt="โหมดการทำงานและ Health Check" loading="lazy"></figure>
-<p class="micro"><span data-en="Posting mode options and system Health Check">ตัวเลือกโหมดโพสต์ และตรวจสุขภาพระบบ</span></p>
+<div class="gal" id="gal">
+<div class="gal-nav"><span><span data-en="Swipe or use the arrows to see more">เลื่อนหรือกดลูกศรเพื่อดูภาพถัดไป</span></span><button class="sq" type="button" id="galPrev" aria-label="ภาพก่อนหน้า"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button class="sq" type="button" id="galNext" aria-label="ภาพถัดไป"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<div class="gal-track" id="galTrack" tabindex="0" role="region" aria-label="ภาพหน้าจอ Clip Poster Helper">
+<figure class="gal-item"><img src="../../images/cph-queue.png" alt="รายการคลิปรอโพสต์ แยกตามแพลตฟอร์มและเวลา" loading="lazy"><p class="micro"><span data-en="Clip queue by status, with time and platform">คิวคลิปแยกตามสถานะ พร้อมเวลาและแพลตฟอร์ม</span></p></figure>
+<figure class="gal-item"><img src="../../images/cph-all.png" alt="รายการทั้งหมด แสดงสถานะลงแล้วของ Facebook, Instagram, TikTok" loading="lazy"><p class="micro"><span data-en="See every platform's status in one panel">ดูสถานะรายแพลตฟอร์มได้ในแผงเดียว</span></p></figure>
+<figure class="gal-item"><img src="../../images/cph-settings.png" alt="หน้าตั้งค่า เชื่อมต่อชีต ธีม และสีเน้น" loading="lazy"><p class="micro"><span data-en="Sheet connection, theme and accent color settings">ตั้งค่าการเชื่อมต่อชีต ธีม และสีเน้น</span></p></figure>
+<figure class="gal-item"><img src="../../images/cph-health.png" alt="โหมดการทำงานและ Health Check" loading="lazy"><p class="micro"><span data-en="Posting mode options and system Health Check">ตัวเลือกโหมดโพสต์ และตรวจสุขภาพระบบ</span></p></figure>
+</div></div>
 
 <p class="note"><span data-en="Note: when auto-post mode is on, the extension confirms and posts for real without asking again. We recommend testing with a single clip first.">หมายเหตุ: เมื่อเปิดโหมดโพสต์อัตโนมัติ ระบบจะกดยืนยันและโพสต์จริงทันทีโดยไม่ถามซ้ำ แนะนำให้ทดสอบกับคลิปเดียวก่อน</span></p>
 </div>
@@ -75,5 +84,6 @@
 <nav aria-label="ข้อมูล"><b><span data-en="Info">ข้อมูล</span></b><ul><li><a href="../../privacy/index.html"><span data-en="Privacy policy">นโยบายความเป็นส่วนตัว</span></a></li><li><a href="../../terms/index.html"><span data-en="Terms of use">เงื่อนไขการใช้งาน</span></a></li><li><a href="../../refund/index.html"><span data-en="Refund policy">นโยบายการคืนเงิน</span></a></li><li><a href="../../changelog/index.html"><span data-en="Changelog">ประกาศอัปเดต</span></a></li></ul></nav>
 </div><p class="copy">© 2026 แป๊บเดียว (PepDiao)</p></div></footer>
 <script src="../../assets/app.js"></script>
+<script>(function(){var t=document.getElementById("galTrack"),p=document.getElementById("galPrev"),n=document.getElementById("galNext");if(!t||!p||!n)return;function go(d){t.scrollBy({left:d*Math.max(t.clientWidth*.8,200),behavior:"smooth"})}p.addEventListener("click",function(){go(-1)});n.addEventListener("click",function(){go(1)})})();</script>
 </body>
 </html>
